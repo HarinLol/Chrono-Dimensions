@@ -17,6 +17,92 @@
 .action:active{transform:translateY(2px);filter:brightness(1.2)}.action{transition:transform .08s,filter .12s}
 @media(max-width:600px){.leftcontrols{width:34%;}.joystick{width:86px;height:86px}.joy-knob{width:39px;height:39px}.hint{display:none}.actions{gap:4px}}
 @media(max-height:560px){.joystick{width:70px;height:70px}.joy-knob{width:34px;height:34px}.joy-label{bottom:-12px}}
+
+/* LANDSCAPE MOBILE LAYOUT + CLEAR ABILITY COLOURS + TUTORIAL */
+.action{background-image:none!important;border:1px solid #ffffff75;font-weight:1000;letter-spacing:.15px;text-shadow:0 1px 2px #0007}
+.action.attack{background:#d94363!important;box-shadow:0 4px 0 #74243f,0 0 15px #f34e7550}
+.action.freeze{background:#237bdb!important;box-shadow:0 4px 0 #15427e,0 0 15px #3897ff55}
+.action.rewind{background:#8346ce!important;box-shadow:0 4px 0 #492579,0 0 15px #ad73ff55}
+.action.dash{background:#078f85!important;box-shadow:0 4px 0 #07584f,0 0 15px #36e0c755}
+.action:disabled{filter:brightness(.68)!important;opacity:.96!important}
+.tutorial-link{display:block;margin:8px auto 0;background:transparent;color:#9eeeff;text-decoration:underline;text-underline-offset:3px;font-weight:900;font-size:11px;padding:5px 10px;border-radius:8px}
+.tutorial-link:active{color:#fff;background:#5cdfff22}
+.tutorial-overlay{position:fixed!important;inset:0!important;z-index:80!important;background:linear-gradient(125deg,#050d21ee,#111542f2)!important;padding:12px!important}
+.tutorial-modal{width:min(94vw,680px)!important;max-height:92dvh!important;overflow:auto;padding:clamp(12px,2.8vh,22px)!important}
+.tutorial-kicker{font-size:10px;font-weight:1000;letter-spacing:2px;color:#9bc5fa;text-transform:uppercase;margin-bottom:8px}
+.tutorial-body{display:flex;align-items:center;gap:15px;text-align:left;margin:8px 0 12px}
+.tutorial-symbol{width:76px;height:76px;flex:none;border-radius:20px;display:grid;place-items:center;font-size:42px;background:#10264a;border:1px solid #83dfff66;box-shadow:inset 0 0 22px #5bdfff22,0 0 20px #50bfff22;animation:tutorialFloat 2.2s ease-in-out infinite}
+.tutorial-copy{min-width:0;flex:1}
+.tutorial-title{font-size:clamp(20px,4vw,29px);font-weight:1000;line-height:1.05;margin:0 0 6px;color:#f4f8ff}
+.tutorial-text{font-size:clamp(12px,1.8vw,14px);line-height:1.45;color:#d5e5ff;margin:0}
+.tutorial-tip{margin-top:8px;padding:8px 10px;border-radius:10px;background:#07172f;border:1px solid #6c9bd866;color:#aeeaff;font-size:11px;font-weight:800;line-height:1.35}
+.tutorial-progress{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin:10px 0 9px}
+.tutorial-progress span{height:5px;border-radius:5px;background:#33476c}
+.tutorial-progress span.active{background:#69e4ff;box-shadow:0 0 9px #69e4ff88}
+.tutorial-nav{display:flex;gap:9px;align-items:center}
+.tutorial-nav button{margin-top:0;min-height:40px}
+.tutorial-nav .secondary{width:34%;padding:9px 10px}
+.tutorial-nav .primary{flex:1;padding:9px 12px}
+.tutorial-skip{margin-top:8px;background:transparent;color:#9bb5d8;font-size:10px;font-weight:900;padding:5px 12px}
+.rotate-overlay{display:none;position:fixed;inset:0;z-index:9999;align-items:center;justify-content:center;padding:24px;background:radial-gradient(circle at 50% 35%,#1b3b70,#070d20 72%);text-align:center}
+.rotate-card{max-width:340px;border:1px solid #75cfff66;background:#0b1a37eF;border-radius:22px;padding:24px;box-shadow:0 15px 40px #0009}
+.rotate-icon{font-size:56px;line-height:1;margin-bottom:13px;color:#7beaff;animation:rotateHint 2.2s ease-in-out infinite}
+.rotate-card h2{font-size:21px;margin:0 0 8px;letter-spacing:.6px}
+.rotate-card p{font-size:13px;line-height:1.5;color:#bfd4f4;margin:0}
+@keyframes tutorialFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes rotateHint{0%,100%{transform:rotate(0deg)}50%{transform:rotate(90deg)}}
+@media (orientation:landscape) and (max-height:560px){
+ .app{padding:5px;gap:4px}.frame{width:100%;height:calc(100dvh - 10px);max-height:none;gap:4px}
+ .topbar{height:36px;padding:4px 9px;border-radius:11px}.brand{font-size:16px}.topstats{font-size:9px;gap:5px}.pill{padding:4px 7px}
+ .stage{border-radius:13px;min-height:120px}.hud{inset:5px 6px auto}.hudcard{padding:4px 6px;border-radius:8px}.hudtitle{font-size:8px;margin-bottom:3px}.bar{height:6px}.bossbar{top:44px}.bossbar strong{font-size:9px}.bossbar .bar{height:8px}
+ .bottom{height:74px;gap:6px}.leftcontrols{width:21%;justify-content:flex-start}.joystick{width:68px;height:68px}.joy-knob{width:32px;height:32px}.joy-label{bottom:-12px;font-size:7px}.hint{display:none}
+ .actions{gap:6px;flex:1}.action{min-width:0;max-width:none;padding:4px 2px;border-radius:10px;font-size:clamp(9px,1.5vw,12px)}.action small{font-size:8px;margin-top:3px}
+ .footer{display:none}.tutorial-modal{width:min(94vw,680px)!important;max-height:91dvh!important;padding:10px 15px!important}.tutorial-body{gap:12px;margin:4px 0 7px}.tutorial-symbol{width:59px;height:59px;font-size:32px;border-radius:15px}.tutorial-kicker{margin-bottom:4px}.tutorial-title{font-size:22px}.tutorial-text{font-size:12px;line-height:1.35}.tutorial-tip{font-size:10px;margin-top:5px;padding:6px 8px}.tutorial-progress{margin:7px 0}.tutorial-nav button{min-height:34px}.tutorial-skip{margin-top:4px}
+}
+/* SHORT LANDSCAPE PHONE FIX: keep the arena full-height and float controls over it. */
+@media (orientation:landscape) and (max-height:560px){
+  .app{height:100dvh;min-height:0;padding:3px;gap:0;}
+  .frame{position:relative;width:100%;height:100dvh;max-height:none;min-height:0;gap:3px;}
+  .topbar{height:31px;flex:0 0 31px;padding:3px 8px;border-radius:10px;}
+  .brand{font-size:clamp(13px,2.4vw,17px);}
+  .topstats{font-size:9px;gap:4px;}
+  .pill{padding:3px 6px;}
+  .stage{flex:1 1 auto;height:auto;min-height:0;border-radius:12px;}
+  .hud{inset:4px 5px auto;gap:5px;}
+  .hudcard{width:31%;padding:3px 5px;border-radius:7px;}
+  .hudtitle{font-size:8px;margin-bottom:2px;}
+  .bar{height:5px;}
+  .bossbar{top:34px;width:min(58%,440px);}
+  .bossbar strong{font-size:8px;}
+  .bossbar .bar{height:7px;}
+  .bottom{position:absolute;left:6px;right:6px;bottom:5px;height:54px;z-index:9;margin:0;gap:5px;align-items:center;pointer-events:none;}
+  .leftcontrols{width:17%;height:54px;justify-content:flex-start;pointer-events:auto;}
+  .joystick{width:50px;height:50px;}
+  .joy-knob{width:27px;height:27px;}
+  .joy-label{bottom:-10px;font-size:7px;}
+  .hint{display:none;}
+  .actions{flex:1;min-width:0;gap:5px;pointer-events:auto;}
+  .action{height:44px;min-width:0;max-width:none;padding:3px 2px;border-radius:9px;font-size:clamp(8px,1.45vw,11px);}
+  .action small{font-size:7px;margin-top:2px;}
+  .footer{display:none;}
+  #menuOverlay,#resultOverlay,#upgradeOverlay{position:fixed;inset:0;z-index:70;padding:5px;background:linear-gradient(120deg,#071127ee,#0c1234f2);}
+  #menuOverlay .modal{width:min(94vw,760px);max-height:calc(100dvh - 10px);padding:7px 10px;display:grid;grid-template-columns:1fr 1fr;align-content:center;gap:3px 7px;overflow:auto;}
+  #menuOverlay .logo{grid-column:1/-1;font-size:clamp(22px,5.1vh,30px);line-height:.84;}
+  #menuOverlay .subtitle{grid-column:1/-1;font-size:10px;margin:1px 0 2px;}
+  #menuOverlay .featuregrid{grid-column:1/-1;gap:4px;margin:2px 0;}
+  #menuOverlay .feature{padding:3px 2px;font-size:8px;}
+  #menuOverlay .feature strong{font-size:12px;margin-bottom:0;}
+  #menuOverlay .featuregrid+div{grid-column:1/-1;font-size:9px!important;}
+  #menuOverlay .dim-select{grid-column:1/-1;gap:5px;margin:2px 0;}
+  #menuOverlay .dim{padding:4px 3px;font-size:9px;}
+  #menuOverlay .dim i{font-size:13px;margin-bottom:0;}
+  #menuOverlay #startBtn,#menuOverlay #upgradeBtn{margin:0;padding:7px 4px;font-size:10px;}
+  #menuOverlay #helpBtn{grid-column:1/-1;margin:0;padding:2px 6px;font-size:9px;}
+  #menuOverlay .mobile-note{display:none;}
+  #resultOverlay .modal,#upgradeOverlay .modal{max-height:calc(100dvh - 12px);width:min(94vw,600px);padding:10px;}
+}
+@media (orientation:portrait) and (pointer:coarse){.rotate-overlay{display:flex}}
+
 </style>
 </head>
 <body><div class="app"><div class="frame">
@@ -24,28 +110,62 @@
 <main class="stage" id="stage"><canvas id="game" width="960" height="540"></canvas>
 <div class="hud"><div class="hudcard"><div class="hudtitle"><span>CHRONO TRAVELER</span><span id="levelText">LV 1</span></div><div class="bar"><i id="hpFill"></i></div><div class="hudtitle" style="margin:4px 0 0"><span id="hpText">100 / 100 HP</span><span id="killText">0 / 8</span></div></div><div class="hudcard" style="text-align:right"><div class="hudtitle"><span id="worldHud">TIME FIELDS</span><span id="stageText">EXPLORATION</span></div><div class="bar"><i id="xpFill" style="background:linear-gradient(90deg,#68d8ff,#a28bff);width:0%"></i></div><div class="hudtitle" style="margin:4px 0 0"><span id="xpText">0 / 5 ECHOES</span><span id="shardHud">◆ 0</span></div></div></div>
 <div class="bossbar" id="bossBar"><strong id="bossName">CLOCKWORK COLOSSUS</strong><div class="bar"><i id="bossFill"></i></div></div><div class="toast" id="toast"></div>
-<div class="overlay" id="menuOverlay"><div class="modal"><div class="logo">CHRONO<br><b>DIMENSIONS</b></div><div class="subtitle">Explore fractured worlds. Steal time back. Rewrite your fate.</div><div class="featuregrid"><div class="feature"><strong>⏳</strong>TIME POWERS</div><div class="feature"><strong>✦</strong>DIMENSION BOSSES</div><div class="feature"><strong>∞</strong>UPGRADES & SECRETS</div></div><div style="font-weight:900;font-size:12px;color:#a9dfff">CHOOSE YOUR DESTINATION</div><div class="dim-select" id="dimensionSelect"></div><button class="primary" id="startBtn">ENTER DIMENSION</button><button class="secondary" id="upgradeBtn">CHRONO CORE UPGRADES</button><div class="mobile-note">Move with the joystick or WASD · Attack · Freeze · Rewind · Dash</div><div class="mobile-note" id="saveNote">Progress saves automatically on this device.</div></div></div>
+<div class="overlay" id="menuOverlay"><div class="modal"><div class="logo">CHRONO<br><b>DIMENSIONS</b></div><div class="subtitle">Explore fractured worlds. Steal time back. Rewrite your fate.</div><div class="featuregrid"><div class="feature"><strong>⏳</strong>TIME POWERS</div><div class="feature"><strong>✦</strong>DIMENSION BOSSES</div><div class="feature"><strong>∞</strong>UPGRADES & SECRETS</div></div><div style="font-weight:900;font-size:12px;color:#a9dfff">CHOOSE YOUR DESTINATION</div><div class="dim-select" id="dimensionSelect"></div><button class="primary" id="startBtn">ENTER DIMENSION</button><button class="secondary" id="upgradeBtn">CHRONO CORE UPGRADES</button><button class="tutorial-link" id="helpBtn" type="button">HOW TO PLAY · TUTORIAL</button><div class="mobile-note">Landscape recommended · Joystick · Attack · Freeze · Rewind · Dash</div><div class="mobile-note" id="saveNote">Progress saves automatically on this device.</div></div></div>
 <div class="overlay hidden" id="resultOverlay"><div class="modal"><div class="logo" id="resultTitle">DIMENSION CLEARED</div><div class="subtitle" id="resultText">The portal is stable.</div><div class="featuregrid"><div class="feature"><strong id="rewardShards">+0</strong>CHRONO SHARDS</div><div class="feature"><strong id="rewardXP">+0</strong>TRAVEL XP</div><div class="feature"><strong id="rewardUnlock">—</strong>NEW WORLD</div></div><button class="primary" id="nextBtn">CONTINUE</button><button class="secondary" id="menuBtn">RETURN TO DIMENSION HUB</button></div></div>
 <div class="overlay hidden" id="upgradeOverlay"><div class="modal"><div class="logo" style="font-size:30px">CHRONO CORE</div><div class="subtitle">Spend shards to improve your traveler permanently.</div><div id="upgradeList"></div><button class="secondary" id="closeUpgrade">BACK</button></div></div>
 </main>
-<div class="bottom"><div class="leftcontrols"><div class="joystick" id="joystick" aria-label="Movement joystick"><div class="joy-ring"></div><div class="joy-knob" id="joyKnob"></div><div class="joy-label">MOVE</div></div><div class="hint">DRAG TO MOVE<br>Use your thumb<br>to steer.</div></div><div class="actions"><button class="action attack" id="attackBtn">✦ ATTACK<small>SPACE</small></button><button class="action freeze" id="freezeBtn">◈ FREEZE<small>Q · 8s</small></button><button class="action rewind" id="rewindBtn">↶ REWIND<small>E · 10s</small></button><button class="action dash" id="dashBtn">➤ DASH<small>SHIFT</small></button></div></div><div class="footer">CHRONO DIMENSIONS · A NEW TIMELINE BEGINS</div>
+<div class="bottom"><div class="leftcontrols"><div class="joystick" id="joystick" aria-label="Movement joystick"><div class="joy-ring"></div><div class="joy-knob" id="joyKnob"></div><div class="joy-label">MOVE</div></div><div class="hint">DRAG TO MOVE<br>Use your thumb<br>to steer.</div></div><div class="actions"><button class="action attack" id="attackBtn">✦ ATTACK<small id="attackHint">SPACE</small></button><button class="action freeze" id="freezeBtn">◈ FREEZE<small id="freezeHint">Q · READY</small></button><button class="action rewind" id="rewindBtn">↶ REWIND<small id="rewindHint">E · READY</small></button><button class="action dash" id="dashBtn">➤ DASH<small id="dashHint">SHIFT · READY</small></button></div></div><div class="footer">CHRONO DIMENSIONS · A NEW TIMELINE BEGINS</div>
 </div></div>
+<div class="overlay tutorial-overlay hidden" id="tutorialOverlay" role="dialog" aria-modal="true" aria-labelledby="tutorialTitle">
+  <div class="modal tutorial-modal">
+    <div class="tutorial-kicker" id="tutorialKicker">BASIC TRAINING · 1 / 7</div>
+    <div class="tutorial-body">
+      <div class="tutorial-symbol" id="tutorialSymbol">🕹️</div>
+      <div class="tutorial-copy">
+        <h2 class="tutorial-title" id="tutorialTitle">MOVE</h2>
+        <p class="tutorial-text" id="tutorialText">Drag the joystick to move.</p>
+        <div class="tutorial-tip" id="tutorialTip">Your thumb controls the glowing knob.</div>
+      </div>
+    </div>
+    <div class="tutorial-progress" id="tutorialProgress"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="tutorial-nav"><button class="secondary" id="tutorialBack" type="button">BACK</button><button class="primary" id="tutorialNext" type="button">NEXT</button></div>
+    <button class="tutorial-skip" id="tutorialSkip" type="button">SKIP TUTORIAL</button>
+  </div>
+</div>
+<div class="rotate-overlay" id="rotateOverlay" role="status" aria-live="polite">
+  <div class="rotate-card"><div class="rotate-icon">↻</div><h2>ROTATE YOUR PHONE</h2><p>Chrono Dimensions is designed for landscape play. Turn your phone sideways to see the full arena and all four ability buttons.</p></div>
+</div>
 <script>
 (()=>{'use strict';
-const canvas=document.getElementById('game'),ctx=canvas.getContext('2d',{alpha:false});const W=960,H=540;
+const canvas=document.getElementById('game');const H=540;const stageBox=document.getElementById('stage');const stageRatio=(stageBox.clientWidth||960)/(stageBox.clientHeight||540);const W=Math.max(960,Math.round(H*stageRatio));canvas.width=W;canvas.height=H;const ctx=canvas.getContext('2d',{alpha:false});
 const $=id=>document.getElementById(id);
 const worlds=[{name:'Time Fields',short:'TIME WORLD',boss:'Clockwork Colossus',bg:['#10254d','#07172e'],accent:'#62eaff',enemy:'echo',desc:'A broken clockwork valley where seconds fall like rain.'},{name:'Ember Rift',short:'EMBER RIFT',boss:'Cinder Titan',bg:['#51233a','#1b1129'],accent:'#ff9a69',enemy:'ember',desc:'A burning world caught in an endless sunset.'},{name:'Void Shards',short:'VOID WORLD',boss:'The Null Regent',bg:['#241b50','#080c24'],accent:'#b69aff',enemy:'void',desc:'A silent dimension where reality is cracking.'}];
 const freshSave=()=>({unlocked:1,shards:0,xp:0,level:1,upgrades:{power:0,vitality:0,freeze:0},cleared:[],best:{}});let save;
 try{save=Object.assign(freshSave(),JSON.parse(localStorage.getItem('chronoDimensionsSave')||'{}'));save.upgrades=Object.assign(freshSave().upgrades,save.upgrades||{});save.cleared=Array.isArray(save.cleared)?save.cleared:[];}catch{save=freshSave()}
 function persist(){localStorage.setItem('chronoDimensionsSave',JSON.stringify(save));updateStats()}
+const tutorialSteps=[
+ {title:'MOVE AROUND',icon:'🕹️',color:'#69e5ff',text:'Drag the glowing joystick on the LEFT side of the screen. Push it in any direction to walk around the arena.',tip:'You can move diagonally too. On a keyboard, use WASD or the arrow keys.'},
+ {title:'ATTACK',icon:'⚔️',color:'#ff617e',text:'Tap the RED ATTACK button to swing at nearby enemies. You must get close enough for your strike to connect.',tip:'Attack range is short. Move toward an enemy, then tap ATTACK. Keyboard: SPACE or J.'},
+ {title:'CHRONO FREEZE',icon:'❄️',color:'#4aa6ff',text:'Tap the BLUE FREEZE button to stop enemies and the boss from moving for about 2.4 seconds.',tip:'Base cooldown: 8 seconds. The button stays blue and shows the remaining cooldown.'},
+ {title:'REWIND',icon:'↶',color:'#bd8aff',text:'Tap the PURPLE REWIND button to jump back to an earlier position and restore health you had at that moment.',tip:'If there is not enough timeline history yet, Rewind restores 15 HP instead. Cooldown: 10 seconds.'},
+ {title:'DASH',icon:'➤',color:'#45e0c8',text:'Tap the TEAL DASH button for a fast burst in the direction you are moving. It also gives you a brief moment of protection.',tip:'Cooldown: 1.4 seconds. If you are standing still, Dash follows the direction your traveler is facing.'},
+ {title:'READ THE HUD',icon:'♥',color:'#77f0b0',text:'Your health and level are shown at the TOP LEFT. The TOP RIGHT shows the dimension, your progress toward 8 echoes, and your Chrono Shards.',tip:'Watch for the boss health bar and move away from its incoming rift blasts.'},
+ {title:'CLEAR THE DIMENSION',icon:'✦',color:'#ffd36a',text:'Defeat 8 Rift Echoes to summon the dimension boss. Defeat that boss to clear the world and earn rewards.',tip:'Use your Chrono Shards in CHRONO CORE UPGRADES, gain levels, and unlock the next dimensions.'}
+];
+let tutorialIndex=0,tutorialLaunchesRun=false;
+function renderTutorial(){const step=tutorialSteps[tutorialIndex];$('tutorialKicker').textContent='BASIC TRAINING · '+(tutorialIndex+1)+' / '+tutorialSteps.length;$('tutorialTitle').textContent=step.title;$('tutorialText').textContent=step.text;$('tutorialTip').textContent=step.tip;$('tutorialSymbol').textContent=step.icon;$('tutorialSymbol').style.color=step.color;$('tutorialSymbol').style.borderColor=step.color+'99';$('tutorialSymbol').style.boxShadow='inset 0 0 22px '+step.color+'22, 0 0 20px '+step.color+'22';const bars=$('tutorialProgress').children;for(let i=0;i<bars.length;i++)bars[i].classList.toggle('active',i<=tutorialIndex);$('tutorialBack').disabled=tutorialIndex===0;$('tutorialBack').style.opacity=tutorialIndex===0?'.45':'1';$('tutorialNext').textContent=tutorialIndex===tutorialSteps.length-1?'START PLAYING':'NEXT';}
+function showTutorial(launchRun){tutorialLaunchesRun=!!launchRun;tutorialIndex=0;$('menuOverlay').classList.add('hidden');$('tutorialOverlay').classList.remove('hidden');renderTutorial();}
+function finishTutorial(){try{localStorage.setItem('chronoDimensionsTutorialSeen','1')}catch{}$('tutorialOverlay').classList.add('hidden');if(tutorialLaunchesRun){startRun()}else{$('menuOverlay').classList.remove('hidden')}}
+function requestLandscape(){try{if(screen.orientation&&typeof screen.orientation.lock==='function'){const lock=screen.orientation.lock('landscape');if(lock&&typeof lock.catch==='function')lock.catch(()=>{});}}catch{}}
+function beginFromHub(){requestLandscape();let seen=false;try{seen=localStorage.getItem('chronoDimensionsTutorialSeen')==='1'}catch{}if(seen)startRun();else showTutorial(true)}
 let selected=0,state='menu',player,enemies=[],particles=[],slashes=[],rings=[],floatTexts=[],motionEchoes=[],rewindLine=[],boss=null,kills=0,spawnTimer=0,last=0,acc=0,freezeCooldown=0,rewindCooldown=0,dashCooldown=0,freezeTimer=0,past=[],toastTimer=0,elapsed=0,keys={},touchDirs={},attackHeld=false,damageFlash=0,screenShake=0,worldIndex=0,runReward=0,joyX=0,joyY=0,joyActive=false,trailClock=0;
 const rnd=(a,b)=>a+Math.random()*(b-a),clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 function updateStats(){$('shardStat').textContent='◆ '+save.shards+' Shards';$('worldStat').textContent=worlds[selected].short;$('levelText').textContent='LV '+save.level;$('shardHud').textContent='◆ '+save.shards;}
 function buildDimensionButtons(){const root=$('dimensionSelect');root.innerHTML='';worlds.forEach((w,i)=>{const b=document.createElement('button');b.className='dim'+(i===selected?' active':'');b.disabled=i>=save.unlocked;b.innerHTML=`<i>${['◷','♨','◈'][i]}</i>${w.name}<div style="font-size:9px;color:#9db8dd;margin-top:4px">${i<save.unlocked?(save.cleared.includes(i)?'CLEARED':'AVAILABLE'):'LOCKED'}</div>`;b.onclick=()=>{selected=i;buildDimensionButtons();updateStats()};root.appendChild(b)});}
 function notice(t,seconds=2.2){$('toast').textContent=t;$('toast').classList.add('show');toastTimer=seconds}
-function openMenu(){state='menu';joyActive=false;joyX=joyY=0;joyKnob.style.transform='translate(0,0)';$('menuOverlay').classList.remove('hidden');$('resultOverlay').classList.add('hidden');$('upgradeOverlay').classList.add('hidden');$('bossBar').style.display='none';buildDimensionButtons();updateStats();}
+function openMenu(){state='menu';joyActive=false;joyX=joyY=0;joyKnob.style.transform='translate(0,0)';$('tutorialOverlay').classList.add('hidden');$('menuOverlay').classList.remove('hidden');$('resultOverlay').classList.add('hidden');$('upgradeOverlay').classList.add('hidden');$('bossBar').style.display='none';buildDimensionButtons();updateStats();}
 function startRun(){worldIndex=selected;state='play';kills=0;elapsed=0;spawnTimer=.8;enemies=[];particles=[];slashes=[];rings=[];floatTexts=[];motionEchoes=[];rewindLine=[];boss=null;joyX=joyY=0;joyActive=false;trailClock=0;freezeTimer=0;freezeCooldown=0;rewindCooldown=0;dashCooldown=0;past=[];damageFlash=0;screenShake=0;player={x:W/2,y:H*.58,vx:0,vy:0,hp:100+save.upgrades.vitality*20,maxHp:100+save.upgrades.vitality*20,damage:24+save.upgrades.power*6,r:17,faceX:1,faceY:0,attackCd:0,invuln:0};$('menuOverlay').classList.add('hidden');$('resultOverlay').classList.add('hidden');$('bossBar').style.display='none';$('worldHud').textContent=worlds[worldIndex].name.toUpperCase();$('stageText').textContent='RIFT HUNT';$('killText').textContent='0 / 8';$('xpText').textContent='0 / 8 ECHOES';notice(worlds[worldIndex].desc,3);updateHUD();}
-function spawnEnemy(){if(enemies.length>=7)return;const edge=Math.floor(Math.random()*4);let x=edge===0?-25:edge===1?W+25:rnd(50,W-50),y=edge===2?-25:edge===3?H+25:rnd(80,H-60);const base=worldIndex===0?1:worldIndex===1?1.35:1.8;enemies.push({x,y,hp:35*base+save.level*2,max:35*base+save.level*2,r:15,speed:42+worldIndex*11+save.level*.15,damage:9+worldIndex*4,phase:Math.random()*6,hit:0,type:worlds[worldIndex].enemy});}
+function spawnEnemy(){if(enemies.length>=7)return;let x,y;if(W>1300&&player){const a=Math.random()*Math.PI*2,d=rnd(230,390);x=clamp(player.x+Math.cos(a)*d,45,W-45);y=clamp(player.y+Math.sin(a)*d,85,H-55);}else{const edge=Math.floor(Math.random()*4);x=edge===0?-25:edge===1?W+25:rnd(50,W-50);y=edge===2?-25:edge===3?H+25:rnd(80,H-60);}const base=worldIndex===0?1:worldIndex===1?1.35:1.8;enemies.push({x,y,hp:35*base+save.level*2,max:35*base+save.level*2,r:15,speed:42+worldIndex*11+save.level*.15,damage:9+worldIndex*4,phase:Math.random()*6,hit:0,type:worlds[worldIndex].enemy});}
 function spawnBoss(){boss={x:W/2,y:155,hp:900*(1+worldIndex*.8)+save.level*12,max:900*(1+worldIndex*.8)+save.level*12,r:51,phase:1,timer:0,hit:0,attackCd:2.2};enemies=[];$('bossBar').style.display='block';$('bossName').textContent=worlds[worldIndex].boss.toUpperCase();$('stageText').textContent='BOSS BATTLE';notice('RIFT BREACH! '+worlds[worldIndex].boss.toUpperCase()+' HAS ARRIVED!',3);}
 function burst(x,y,color,n=12,speed=130){for(let i=0;i<n;i++){const a=rnd(0,Math.PI*2),v=rnd(speed*.25,speed);particles.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:rnd(.3,.8),max:.8,size:rnd(2,5),color});}}
 function shockwave(x,y,color,radius=120,duration=.42){rings.push({x,y,color,radius,life:duration,max:duration});}
@@ -58,7 +178,7 @@ function useRewind(){if(state!=='play'||rewindCooldown>0)return;rewindCooldown=1
 function dash(){if(state!=='play'||dashCooldown>0)return;dashCooldown=1.4;let dx=joyActive?joyX:((keys.ArrowRight||keys.d?1:0)-(keys.ArrowLeft||keys.a?1:0)),dy=joyActive?joyY:((keys.ArrowDown||keys.s?1:0)-(keys.ArrowUp||keys.w?1:0));for(const k in touchDirs){if(touchDirs[k]){if(k==='left')dx=-1;if(k==='right')dx=1;if(k==='up')dy=-1;if(k==='down')dy=1}}if(!dx&&!dy){dx=player.faceX;dy=player.faceY}const l=Math.hypot(dx,dy)||1;const ox=player.x,oy=player.y;for(let i=1;i<=5;i++)addEcho(ox+(dx/l*100)*(i/6),oy+(dy/l*100)*(i/6),.55);burst(ox,oy,'#8ef7ff',18,145);player.x=clamp(player.x+dx/l*125,25,W-25);player.y=clamp(player.y+dy/l*125,70,H-25);player.faceX=dx/l;player.faceY=dy/l;player.invuln=.34;burst(player.x,player.y,'#5ce9ff',28,195);shockwave(player.x,player.y,'#a8fbff',92,.28);screenShake=.22;}
 function hurt(amount){if(player.invuln>0)return;player.hp-=amount;player.invuln=.6;damageFlash=.28;screenShake=.27;burst(player.x,player.y,'#ff6682',14,145);shockwave(player.x,player.y,'#ff718c',78,.28);floatText(player.x,player.y-26,'-'+Math.ceil(amount),'#ff9aaa');if(player.hp<=0){player.hp=0;endRun(false)}}
 function endRun(win){state=win?'win':'dead';$('resultOverlay').classList.remove('hidden');$('bossBar').style.display='none';$('resultTitle').textContent=win?'DIMENSION CLEARED':'TIMELINE SHATTERED';$('resultText').textContent=win?'You defeated '+worlds[worldIndex].boss+' and stabilized this dimension.':'The rift overwhelmed you. Upgrade your Chrono Core and try again.';const shards=win?30+worldIndex*20:Math.max(2,Math.floor(kills/2));const xp=win?90+worldIndex*60:kills*4;save.shards+=shards;save.xp+=xp;while(save.xp>=save.level*100){save.xp-=save.level*100;save.level++;notice('TRAVELER LEVEL UP! LV '+save.level,1.6)}if(win&&!save.cleared.includes(worldIndex))save.cleared.push(worldIndex);if(win)save.unlocked=Math.max(save.unlocked,Math.min(3,worldIndex+2));persist();$('rewardShards').textContent='+'+shards;$('rewardXP').textContent='+'+xp;$('rewardUnlock').textContent=win&&worldIndex<2?worlds[worldIndex+1].name:win?'RIFT MASTER':'—';$('nextBtn').textContent=win&&worldIndex<2?'ENTER NEXT DIMENSION':'PLAY AGAIN';$('nextBtn').onclick=()=>{if(win&&worldIndex<2){selected=worldIndex+1;startRun()}else startRun()};}
-function updateHUD(){if(!player)return;$('hpFill').style.width=clamp(player.hp/player.maxHp*100,0,100)+'%';$('hpText').textContent=Math.ceil(player.hp)+' / '+player.maxHp+' HP';$('xpFill').style.width=(kills/8*100)+'%';$('killText').textContent=kills+' / 8';$('xpText').textContent=kills+' / 8 ECHOES';$('freezeBtn').disabled=freezeCooldown>0;$('rewindBtn').disabled=rewindCooldown>0;$('dashBtn').disabled=dashCooldown>0;$('freezeBtn').classList.toggle('cooldown',freezeCooldown>0);$('rewindBtn').classList.toggle('cooldown',rewindCooldown>0);if(boss){$('bossFill').style.width=clamp(boss.hp/boss.max*100,0,100)+'%';$('bossName').textContent=worlds[worldIndex].boss.toUpperCase()+' · PHASE '+boss.phase}}
+function updateHUD(){if(!player)return;$('hpFill').style.width=clamp(player.hp/player.maxHp*100,0,100)+'%';$('hpText').textContent=Math.ceil(player.hp)+' / '+player.maxHp+' HP';$('xpFill').style.width=(kills/8*100)+'%';$('killText').textContent=kills+' / 8';$('xpText').textContent=kills+' / 8 ECHOES';$('freezeBtn').disabled=freezeCooldown>0;$('rewindBtn').disabled=rewindCooldown>0;$('dashBtn').disabled=dashCooldown>0;$('freezeBtn').classList.toggle('cooldown',freezeCooldown>0);$('rewindBtn').classList.toggle('cooldown',rewindCooldown>0);$('attackHint').textContent=player.attackCd>0?player.attackCd.toFixed(1)+'s':'SPACE · READY';$('freezeHint').textContent=freezeTimer>0?'ACTIVE':freezeCooldown>0?freezeCooldown.toFixed(1)+'s':'Q · READY';$('rewindHint').textContent=rewindCooldown>0?rewindCooldown.toFixed(1)+'s':'E · READY';$('dashHint').textContent=dashCooldown>0?dashCooldown.toFixed(1)+'s':'SHIFT · READY';if(boss){$('bossFill').style.width=clamp(boss.hp/boss.max*100,0,100)+'%';$('bossName').textContent=worlds[worldIndex].boss.toUpperCase()+' · PHASE '+boss.phase}}
 function update(dt){if(state!=='play')return;elapsed+=dt;freezeCooldown=Math.max(0,freezeCooldown-dt);rewindCooldown=Math.max(0,rewindCooldown-dt);dashCooldown=Math.max(0,dashCooldown-dt);freezeTimer=Math.max(0,freezeTimer-dt);player.attackCd=Math.max(0,player.attackCd-dt);player.invuln=Math.max(0,player.invuln-dt);damageFlash=Math.max(0,damageFlash-dt);screenShake=Math.max(0,screenShake-dt);toastTimer=Math.max(0,toastTimer-dt);if(toastTimer===0)$('toast').classList.remove('show');
 let dx=joyActive?joyX:((keys.ArrowRight||keys.d?1:0)-(keys.ArrowLeft||keys.a?1:0)),dy=joyActive?joyY:((keys.ArrowDown||keys.s?1:0)-(keys.ArrowUp||keys.w?1:0));for(const k in touchDirs)if(touchDirs[k]){if(k==='left')dx=-1;if(k==='right')dx=1;if(k==='up')dy=-1;if(k==='down')dy=1}const len=Math.hypot(dx,dy);if(len){dx/=Math.max(1,len);dy/=Math.max(1,len);player.faceX=dx;player.faceY=dy;player.x=clamp(player.x+dx*220*dt,24,W-24);player.y=clamp(player.y+dy*220*dt,74,H-24);trailClock+=dt;if(trailClock>.055){trailClock=0;addEcho(player.x-player.faceX*8,player.y-player.faceY*8,.32)}}else trailClock=0;if(attackHeld)attack();if(Math.random()<.7)past.push({x:player.x,y:player.y,hp:player.hp});if(past.length>180)past.shift();
 if(!boss){spawnTimer-=dt;if(spawnTimer<=0&&kills<8){spawnEnemy();spawnTimer=Math.max(.7,1.45-kills*.07)}if(kills>=8&&enemies.length===0)spawnBoss()}
@@ -80,7 +200,7 @@ function releaseJoystick(){joyActive=false;joyX=joyY=0;joyKnob.style.transform='
 joystick.addEventListener('pointerdown',e=>{e.preventDefault();joyActive=true;joystick.setPointerCapture(e.pointerId);updateJoystick(e)});
 joystick.addEventListener('pointermove',e=>{if(joyActive){e.preventDefault();updateJoystick(e)}});
 ['pointerup','pointercancel','lostpointercapture'].forEach(ev=>joystick.addEventListener(ev,releaseJoystick));
-$('startBtn').onclick=startRun;$('menuBtn').onclick=openMenu;$('upgradeBtn').onclick=()=>{renderUpgrades();$('upgradeOverlay').classList.remove('hidden')};$('closeUpgrade').onclick=()=>$('upgradeOverlay').classList.add('hidden');
+$('startBtn').onclick=beginFromHub;$('helpBtn').onclick=()=>{requestLandscape();showTutorial(false)};$('tutorialNext').onclick=()=>{if(tutorialIndex<tutorialSteps.length-1){tutorialIndex++;renderTutorial()}else finishTutorial()};$('tutorialBack').onclick=()=>{if(tutorialIndex>0){tutorialIndex--;renderTutorial()}};$('tutorialSkip').onclick=finishTutorial;$('menuBtn').onclick=openMenu;$('upgradeBtn').onclick=()=>{renderUpgrades();$('upgradeOverlay').classList.remove('hidden')};$('closeUpgrade').onclick=()=>$('upgradeOverlay').classList.add('hidden');
 function renderUpgrades(){const specs=[['power','Rift Damage','Increase attack damage by 6.',12+save.upgrades.power*8],['vitality','Traveler Vitality','Increase maximum HP by 20.',12+save.upgrades.vitality*8],['freeze','Frozen Time','Increase freeze duration and reduce cooldown.',18+save.upgrades.freeze*12]];$('upgradeList').innerHTML='';for(const [id,title,desc,cost] of specs){const row=document.createElement('div');row.className='upgrade';const text=document.createElement('div');text.innerHTML=`<strong>${title} · Lv ${save.upgrades[id]}</strong><div style="color:#a9c3e9">${desc}</div>`;const btn=document.createElement('button');btn.textContent='◆ '+cost;btn.disabled=save.shards<cost;btn.onclick=()=>{if(save.shards>=cost){save.shards-=cost;save.upgrades[id]++;persist();renderUpgrades();}};row.append(text,btn);$('upgradeList').append(row)}}
 // Keep mobile buttons from triggering browser gestures.
 document.addEventListener('contextmenu',e=>e.preventDefault());updateStats();buildDimensionButtons();requestAnimationFrame(loop);
